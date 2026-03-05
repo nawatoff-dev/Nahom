@@ -1,0 +1,5 @@
+{
+  "name": "PropTrader Pro",
+  "description": "A professional journaling and checklist tool for Forex prop firm traders.",
+  "requestFramePermissions": ["microphone"]
+}
